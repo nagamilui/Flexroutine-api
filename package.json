@@ -1,0 +1,28 @@
+{
+  "name": "flexroutine-api",
+  "version": "1.0.0",
+  "description": "API REST de agenda flexível desenvolvida com TypeScript, Node.js, Fastify e MySQL, permitindo gerenciar rotinas, acompanhar o progresso das atividades e redistribuir o tempo pendente entre datas futuras.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nagamilui/Flexroutine-api.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/nagamilui/Flexroutine-api/issues"
+  },
+  "homepage": "https://github.com/nagamilui/Flexroutine-api#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
