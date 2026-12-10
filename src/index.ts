@@ -1,8 +1,8 @@
 const projectName = "FlexRoutine API";
 
 console.log(`${projectName} iniciada!`);
-import * as activity from "./service/activity.service";
-
+import * as Activity from "./service/activity.service";
+import { activitySchema } from "./schema/activity.schema";
 type RedistributionStrategy = 
   | "single_day" 
   | "specific_days"
@@ -15,5 +15,4 @@ interface User{
     phone?: string
     timezone?: string
 }
-
 
